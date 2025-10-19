@@ -1,0 +1,5 @@
+print("======================")
+print("Nama : Muhammad Rafi Pratama")
+print("Kelas : 15.1b.01")
+print("Jurusan : Informatika")
+print("======================")

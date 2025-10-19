@@ -1,0 +1,11 @@
+print("======= DATA DIRI MAHASISWA =======")
+nim = input("NIM : ")
+nama = input("Nama Lengkapp : ")
+jurusan = input("Jurusan : ")
+alamat = input("Alamat : ")
+
+print("Hasil cetak diatas adalah :")
+print("Nim : " +str(nim)) #tanda tambah sama fungsinya dengan ( , )
+print("Nama : " +str(nama))
+print("Jurusan : " +str(jurusan))
+print("Alamat : " +str(alamat))

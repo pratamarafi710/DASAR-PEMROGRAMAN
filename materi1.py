@@ -1,0 +1,1 @@
+print("pertemuan 1, menginstall python")
